@@ -1,0 +1,31 @@
+config_version=5
+[application]
+run/max_fps=60
+config/name="Fracture Lab 1.6 - GODOT BETA"
+run/main_scene="res://yard.tscn"
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=800
+window/size/window_width_override=1120
+window/size/window_height_override=700
+window/stretch/mode="canvas_items"
+[physics]
+3d/physics_engine="Jolt Physics"
+jolt_physics_3d/limits/max_bodies=32768
+jolt_physics_3d/limits/max_body_pairs=131072
+jolt_physics_3d/limits/max_contact_constraints=65536
+jolt_physics_3d/limits/temporary_memory_buffer_size=64
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+
+anti_aliasing/quality/msaa_3d=2
+
+
+
+[editor_plugins]
+enabled=PackedStringArray("res://addons/Fracture Lab 1.6 - GODOT BETA/plugin.cfg")
+
+
+
+
